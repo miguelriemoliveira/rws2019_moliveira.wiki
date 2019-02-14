@@ -3,7 +3,7 @@
 
 Instructions for the **ROS** **Workshop**.
 Miguel Oliveira, Vitor Santos, Bernardo Lourenço.
-February 2019.
+March 2018.
 
 In this workshop each participant will develop his own software module. Each module represents a player which will play a game according to the code written by the participant. 
 
