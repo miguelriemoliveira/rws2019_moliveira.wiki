@@ -11,6 +11,13 @@ Basic rules:
 
 # Previous events
 
+
+## Workshop at University of Aveiro, 2018
+
+https://www.youtube.com/watch?v=ja2APGL8PsA&feature=youtu.be
+
+https://www.youtube.com/watch?v=ugAEZK_LUok&feature=youtu.be
+
 ## Workshop at FEUP INESC
 
 This event took place in June 2015. Check the videos.
@@ -28,4 +35,5 @@ https://youtu.be/2_QunQyM_hE
 https://youtu.be/DrDGVSIG_KI
 
 https://youtu.be/G9W78h5mEbQ
+
 

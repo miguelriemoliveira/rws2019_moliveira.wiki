@@ -9,9 +9,9 @@ If you already have an account skip this step.
 # Install ROS 
 
 NOTE: you should do this before the start of the workshop, because it might take some time.
-**Mandatory** versions: ROS Kinetic, Ubuntu 16.04.
+**Mandatory** versions: ROS Melodic, Ubuntu 18.04.
 
-To install, follow [these](http://wiki.ros.org/kinetic/Installation/Ubuntu) instructions.
+To install, follow [these](http://wiki.ros.org/melodic/Installation/Ubuntu) instructions.
 
 # Initialize you catkin workspace
 
@@ -19,9 +19,9 @@ Follow the instructions from [here](http://wiki.ros.org/catkin/Tutorials/create_
 
 # Complete some ROS tutorials
 
-ROS tutorials 1 through 16 from [http://wiki.ros.org/ROS/Tutorials](http://wiki.ros.org/ROS/Tutorials) should be
+Begginer level ROS tutorials 1 through 19 from [http://wiki.ros.org/ROS/Tutorials](http://wiki.ros.org/ROS/Tutorials) should be
 completed.
 
 Use the catkin (and not rosbuild) to build your packages
 
-You can skip the python tutorials
+You can skip the python tutorials if you wish.
