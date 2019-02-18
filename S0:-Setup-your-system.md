@@ -45,4 +45,8 @@ It is important that you have a good Inegrated Development Environment configure
 
 There are several from which to choose:
 
+VSCode 
+CLion 
+vim (for the insane! no links for this one...)
+
 
