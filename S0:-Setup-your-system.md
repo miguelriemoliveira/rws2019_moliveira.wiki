@@ -2,7 +2,7 @@
 
 In you catkin workspace, create a folder which will contain all the code for the workshop
 
-    mkdir ~/catkin_ws/src/rws2018
+    mkdir ~/catkin_ws/src/rws2019
 
 # Create a git hub repository and clone
 Go to
@@ -18,12 +18,12 @@ In my case, Miguel Oliveira, I created the repository rws2018_moliveira.
 
 Now you can clone the repo (check in your github page the url of your repo)
    
-    cd ~/catkin_ws/src/rws2018
-    git clone https://github.com/miguelriemoliveira/rws2018_moliveira.git
+    cd ~/catkin_ws/src/rws2019
+    git clone https://github.com/miguelriemoliveira/rws2019_moliveira.git
 
 # Create a ROS package inside the repo
 
-    cd ~/catkin_ws/src/rws2018/rws2018_moliveira
+    cd ~/catkin_ws/src/rws2019/rws2019_moliveira
     catkin_create_pkg player_moliveira std_msgs rospy roscpp
 
 package name should be player_flastname, if you are called **f**irstname **lastname**. _std_msgs rospy roscpp_ are other ros packages from which our package depends. Other may be added later, but its better to always put these from the start.
