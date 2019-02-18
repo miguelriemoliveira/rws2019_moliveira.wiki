@@ -45,8 +45,8 @@ It is important that you have a good Inegrated Development Environment configure
 
 There are several from which to choose:
 
-[VSCode](https://github.com/miguelriemoliveira/rws2019_moliveira/wiki/IDE---VSCode-for-ROS) 
-[CLion](https://github.com/miguelriemoliveira/rws2019_moliveira/wiki/IDE-CLION-for-ROS)
-vim (for the insane! no links for this one...)
+* [VSCode](https://github.com/miguelriemoliveira/rws2019_moliveira/wiki/IDE---VSCode-for-ROS) 
+* [CLion](https://github.com/miguelriemoliveira/rws2019_moliveira/wiki/IDE-CLION-for-ROS)
+* vim (for the insane! no links for this one...)
 
 
