@@ -32,11 +32,20 @@ package name should be player_flastname, if you are called **f**irstname **lastn
 
 Now that we have created a new ros package inside the repo, we should synchronize our local copy of the repo with the master version.
 
-    cd ~/catkin_ws/src/rws2018/rws2018_moliveira
+    cd ~/catkin_ws/src/rws2019/rws2019_moliveira
     git status
     git add player_moliveira
     git status
     git commit -m "Added a ros package"
     git push
 
+# Setting up an IDE
+
+It is important that you have a good Inegrated Development Environment configured before you start.
+
+There are several from which to choose:
+
+## Clion / PyCharm
+
+It is possible to get this software using an academic license, see [https://www.jetbrains.com/student/](https://www.jetbrains.com/student/)
 
