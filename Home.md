@@ -32,4 +32,4 @@ You must first make sure you have all the [prerequisites](https://github.com/mig
 
 # Setup 
 
-[Setup](https://github.com/miguelriemoliveira/rws2019_moliveira/wiki/Session-0:-Setup) your system before starting to code!
+[Setup](https://github.com/miguelriemoliveira/rws2019_moliveira/wiki/S0:-Setup-your-system) your system before starting to code!
