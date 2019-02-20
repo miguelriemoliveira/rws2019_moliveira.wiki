@@ -3,53 +3,78 @@
 ## Install vscode
 
 ```sh
-wget -qO- https://git.io/vAPG4 | bash
+$ wget -qO- https://git.io/fhdND | bash
 ```
 
-[![asciicast](https://asciinema.org/a/1aUblWhxdaF7gPmpbP7QNxdcW.png)](https://asciinema.org/a/1aUblWhxdaF7gPmpbP7QNxdcW)
-
-## Open your project in vscode
+## Open your project through the terminal in vscode
 
 ```sh
-code tutorial
+$ cd rws2019_myself
+$ code .
 ```
+
 ## Intro screen
 
-[![VSCode Intro Screen](https://s17.postimg.org/bgei249y7/intro.png)](https://postimg.org/image/x2tij58ij/)
+![Welcoming Screen](https://raw.githubusercontent.com/miguelriemoliveira/rws2019_moliveira/master/docs/vscode/welcoming-screen.png)
 
-## Setup the environment
-
-To setup the environment, press <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>P</kbd> and select `ROS: Update C++ Properties`
-
-[![Screenshot_20180228_231759.png](https://s17.postimg.org/nam8zhkzz/Screenshot_20180228_231759.png)](https://postimg.org/image/by9nhpcaz/)
-
-## Voilá, its done :ok_hand::ok_hand::ok_hand:
+Voilá, its done :ok_hand::ok_hand::ok_hand:
 
 # Features with VS Code
+
+- Intellisense/autocompletion: when you type something, some suggestions appear.
+
+![Autocompletion](https://raw.githubusercontent.com/miguelriemoliveira/rws2019_moliveira/master/docs/vscode/autocompletion.png)
+
+- Tree Explorer: type <kbd>Ctrl</kbd> + <kbd>B</kbd>.
+
+![Tree Explorer](https://raw.githubusercontent.com/miguelriemoliveira/rws2019_moliveira/master/docs/vscode/file-explorer.png)
+
+- Integrated Console: type <kbd>Ctrl</kbd> + <kbd>`</kbd>.
+
+![IntegratedConsole](https://raw.githubusercontent.com/miguelriemoliveira/rws2019_moliveira/master/docs/vscode/integrated-console.png)
+
+- Fast File Opening: find files really easily with <kbd>Ctrl</kbd> + <kbd>P</kbd>.
+
+![Fast File Opening](https://raw.githubusercontent.com/miguelriemoliveira/rws2019_moliveira/master/docs/vscode/file-navigation.png)
+
+- Symbol explorer: find variables, types, etc... with the command explorer with <kbd>@</kbd>.
+
+![Symbol Explorer](https://raw.githubusercontent.com/miguelriemoliveira/rws2019_moliveira/master/docs/vscode/symbol-explorer.png)
+
+- Go to / Show definition / declaration: <kbd>Ctrl</kbd> (+ <kbd>Shift</kbd>) + <kbd>F10</kbd> /<kbd>Ctrl</kbd> + <kbd>F12</kbd>
+
+![GotoDefinition](https://raw.githubusercontent.com/miguelriemoliveira/rws2019_moliveira/master/docs/vscode/goto-definition.png)
+
+- Breadcrumbs: allow you to understand where you are and were to find close items
+
+![BreadCrumbs](https://raw.githubusercontent.com/miguelriemoliveira/rws2019_moliveira/master/docs/vscode/breadcrumbs.png)
+
+- Git integration: push, pull, show changes, who changed this line?, etc...
+
+# Editing tricks:
+
+- comment a line: <kbd>Ctrl</kbd> + <kbd>/</kbd>
+
+- find and edit several words: <kbd>Ctrl</kbd> + <kbd>D</kbd>
+
+- multiline editing: <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>&darr;</kbd>
 
 ## Intellisense
 
 VSCode has support for autocompletion. This means that when you type something, some suggestions appear.
 
-[![Screenshot_20180228_232806.png](https://s17.postimg.org/ymyuhrtu7/Screenshot_20180228_232806.png)](https://postimg.org/image/9gxwaxsjv/)
 
 ## Tree Explorer
 
 To open the Tree Exprorer, type <kbd>Ctrl</kbd> + <kbd>B</kbd>.
 
-[![Screenshot_20180228_235619.png](https://s17.postimg.org/u3mlw8otb/Screenshot_20180228_235619.png)](https://postimg.org/image/vvfkr5863/)
-
 ## Integrated Console
 
 To open the console, type <kbd>Ctrl</kbd> + <kbd>`</kbd>.
 
-[![Screenshot_20180228_235520.png](https://s17.postimg.org/7exewnka7/Screenshot_20180228_235520.png)](https://postimg.org/image/e5dw637fv/)
-
 ## Fast File Opening
 
 Find files really easily with <kbd>Ctrl</kbd> + <kbd>P</kbd>.
-
-[![Screenshot_20180228_235336.png](https://s17.postimg.org/wxpr9kodr/Screenshot_20180228_235336.png)](https://postimg.org/image/k6bl32eln/)
 
 # Cool editing tricks
 
