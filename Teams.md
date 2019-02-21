@@ -19,8 +19,7 @@ Diogo Silva | player_dsilva | https://github.com/diogosilva0307/rws2019_dsilva
 Name | Player name(*) | Github repository
 -------- | ---------| --------
 Miguel Oliveira | player_moliveira | https://github.com/miguelriemoliveira/rws2019_moliveira
-João Santos | palyer_j.santos | https://github.com/joao-pm-santos96
-
+João Santos | palyer_jsantos | https://github.com/joao-pm-santos96/rws2019_jsantos
 
 (*) Should abide to the ROS naming rules and the conventions defined for this game. Example, 
 if you are called **f**irstname **lastname**, your player name should be **player_flastname**. 
