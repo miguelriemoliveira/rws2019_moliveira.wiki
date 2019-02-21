@@ -7,3 +7,4 @@ Miguel Riem de Oliveira, mriem@ua.pt
 Name  | email | Institution
 --------- | --------  | -------- 
 Jonh Doe | johndoe@gmail.com | DEM UA
+Tiago Madeira | tiagomadeira@ua.pt | Deti
