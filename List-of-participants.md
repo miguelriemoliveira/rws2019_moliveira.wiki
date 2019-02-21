@@ -8,6 +8,4 @@ Name  | email | Institution
 --------- | --------  | -------- 
 Jonh Doe | johndoe@gmail.com | DEM UA
 Tiago Madeira | tiagomadeira@ua.pt | Deti
-João Santos | santos.martins.joao@ua.pt | DEM UA
-Daniela Rato | danielarato@ua.pt | DEM UA
-Tiago Tavares | tiagoatavares@ua.pt | DEM UA
+Tiago Pereira | tiago.crispim@ua.pt | DEM
