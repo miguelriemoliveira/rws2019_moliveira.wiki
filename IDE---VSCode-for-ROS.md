@@ -3,7 +3,7 @@
 ## Install vscode
 
 ```sh
-$ wget -qO- https://git.io/fhdND | bash
+$ wget -qO- https://git.io/fhFGC | bash
 ```
 
 ## Open your project through the terminal in vscode
