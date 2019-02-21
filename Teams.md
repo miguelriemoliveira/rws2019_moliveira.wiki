@@ -1,7 +1,7 @@
 # Team Red
 
 Name | Player name(*) | Github repository
--------- | ---------| --------
+Tiago Alemida | player_talmeida | https://github.com/tmralmeida/rws2019_talmeida.git
 Tiago Madeira | player_tmadeira | https://github.com/tiagomfmadeira/rws2019_tmadeira
 
 # Team Green
