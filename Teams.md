@@ -8,17 +8,14 @@ Name | Player name(*) | Github repository
 Name | Player name(*) | Github repository
 -------- | ---------| --------
 Tiago Tavares | player_ttavares | https://github.com/TiagoaTavares
-Diogo Silva | player_diogosilva | https://github.com/diogosilva0307/rws2019_diogosilva
-João Moreira | player_jmoreira | https://github.com/jcmProjects/rws2019_jmoreira.git
+Afonso Castro | player_acastro | https://github.com/afonsocastro/rws2019_acastro
 
 # Team Blue
 
 Name | Player name(*) | Github repository
 -------- | ---------| --------
 Miguel Oliveira | player_moliveira | https://github.com/miguelriemoliveira/rws2019_moliveira
-João Santos | palyer_jsantos | https://github.com/joao-pm-santos96/rws2019_jsantos
-Manuel Ferreira | player_MFerreira | https://github.com/ManuelTFerreira
-Pedro Silva | player_silvamfpedro | https://github.com/SIlvaMFPedro
+João Santos | palyer_j.santos | https://github.com/joao-pm-santos96
 
 
 (*) Should abide to the ROS naming rules and the conventions defined for this game. Example, 
