@@ -12,3 +12,4 @@ Afonso Castro | afonsocastro@ua.pt | DEM UA
 Tiago Almeida | tm.almeida@ua.pt | DEM
 José Nogueira | jnogueira1994@ua.pt | Deti
 Pedro Silva | pedro.mfsilva@ua.pt | DETI
+João Moreira | jcmoreira@ua.pt | DEM
