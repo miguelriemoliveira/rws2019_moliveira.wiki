@@ -10,7 +10,7 @@ João Moreira | player_jmoreira | https://github.com/jcmProjects/rws2019_jmoreir
 
 Name | Player name(*) | Github repository
 -------- | ---------| --------
-Tiago Tavares | player_ttavares | https://github.com/TiagoaTavares
+Tiago Tavares | player_ttavares | https://github.com/TiagoaTavares/rws2019_ttavares
 Afonso Castro | player_acastro | https://github.com/afonsocastro/rws2019_acastro
 Diogo Silva | player_dsilva | https://github.com/diogosilva0307/rws2019_dsilva
 Pedro Silva | player_psilva | https://github.com/SIlvaMFPedro/rws_silvamfpedro
