@@ -16,7 +16,7 @@ João Moreira | player_jmoreira | https://github.com/jcmProjects/rws2019_jmoreir
 Name | Player name(*) | Github repository
 -------- | ---------| --------
 Miguel Oliveira | player_moliveira | https://github.com/miguelriemoliveira/rws2019_moliveira
-João Santos | palyer_j.santos | https://github.com/joao-pm-santos96
+João Santos | palyer_jsantos | https://github.com/joao-pm-santos96/rws2019_jsantos
 Manuel Ferreira | player_MFerreira | https://github.com/ManuelTFerreira
 Pedro Silva | player_silvamfpedro | https://github.com/SIlvaMFPedro
 
