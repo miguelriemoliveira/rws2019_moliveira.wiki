@@ -9,3 +9,4 @@ Name  | email | Institution
 Jonh Doe | johndoe@gmail.com | DEM UA
 Tiago Madeira | tiagomadeira@ua.pt | Deti
 Afonso Castro | afonsocastro@ua.pt | DEM UA
+Tiago Almeida | tm.almeida@ua.pt | DEM
