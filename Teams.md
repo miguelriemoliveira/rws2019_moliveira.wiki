@@ -7,7 +7,7 @@ Name | Player name(*) | Github repository
 
 Name | Player name(*) | Github repository
 -------- | ---------| --------
-
+Tiago Tavares | player_ttavares | https://github.com/TiagoaTavares
 
 # Team Blue
 
