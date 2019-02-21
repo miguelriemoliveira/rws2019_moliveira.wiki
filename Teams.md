@@ -13,7 +13,7 @@ Name | Player name(*) | Github repository
 Tiago Tavares | player_ttavares | https://github.com/TiagoaTavares
 Afonso Castro | player_acastro | https://github.com/afonsocastro/rws2019_acastro
 Diogo Silva | player_dsilva | https://github.com/diogosilva0307/rws2019_dsilva
-**Pedro, ponha lá aqui is seus dados!!!**
+Pedro Silva | player_psilva | https://github.com/SIlvaMFPedro
 **Tiago Pereira** | player_tpereira | https://github.com/hellxberg/rws2019_tpereira.git
 
 **Tiago Pereira is not playing**
