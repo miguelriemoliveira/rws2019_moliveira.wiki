@@ -4,6 +4,7 @@ Name | Player name(*) | Github repository
 -------- | ---------| --------
 José Nogueira | player-jnogueira | https://github.com/Jose-Nogueira/rws2019_jnogueira
 Tiago Madeira | player_tmadeira | https://github.com/tiagomfmadeira/rws2019_tmadeira
+Tiago Almeida | player_talmeida | https://github.com/tmralmeida
 
 # Team Green
 
