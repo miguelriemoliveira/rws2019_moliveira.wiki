@@ -10,6 +10,7 @@ Name | Player name(*) | Github repository
 -------- | ---------| --------
 Tiago Tavares | player_ttavares | https://github.com/TiagoaTavares
 Afonso Castro | player_acastro | https://github.com/afonsocastro/rws2019_acastro
+Tiago Pereira | player_tpereira | https://github.com/hellxberg/rws2019_tpereira.git
 
 # Team Blue
 
