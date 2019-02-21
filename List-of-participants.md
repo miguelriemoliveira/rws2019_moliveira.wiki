@@ -7,7 +7,7 @@ Miguel Riem de Oliveira, mriem@ua.pt
 Name  | email | Institution
 --------- | --------  | -------- 
 Jonh Doe | johndoe@gmail.com | DEM UA
-Tiago Madeira | tiagomadeira@ua.pt | Deti
+Tiago Madeira | tiagomadeira@ua.pt | DETI
 Afonso Castro | afonsocastro@ua.pt | DEM UA
 Tiago Almeida | tm.almeida@ua.pt | DEM
 José Nogueira | jnogueira1994@ua.pt | Deti
