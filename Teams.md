@@ -20,7 +20,7 @@ Name | Player name(*) | Github repository
 -------- | ---------| --------
 Miguel Oliveira | player_moliveira | https://github.com/miguelriemoliveira/rws2019_moliveira
 João Santos | palyer_jsantos | https://github.com/joao-pm-santos96/rws2019_jsantos
-Daniela Rato | palyer_drato | https://github.com/danifpdra/rws2019_drato
+Daniela Rato | player_drato | https://github.com/danifpdra/rws2019_drato
 
 
 (*) Should abide to the ROS naming rules and the conventions defined for this game. Example, 
