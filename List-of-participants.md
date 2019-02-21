@@ -8,5 +8,4 @@ Name  | email | Institution
 --------- | --------  | -------- 
 Jonh Doe | johndoe@gmail.com | DEM UA
 Tiago Madeira | tiagomadeira@ua.pt | Deti
-Tiago Pereira | tiago.crispim@ua.pt | DEM
-Pedro Silva | pedro.mfsilva@ua.pt | DETI
+Afonso Castro | afonsocastro@ua.pt | DEM UA
