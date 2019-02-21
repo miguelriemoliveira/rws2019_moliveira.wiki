@@ -2,6 +2,7 @@
 
 Name | Player name(*) | Github repository
 -------- | ---------| --------
+Tiago Madeira | player_tmadeira | https://github.com/tiagomfmadeira/rws2019_tmadeira
 
 # Team Green
 
