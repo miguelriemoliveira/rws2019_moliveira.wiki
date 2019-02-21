@@ -8,6 +8,7 @@ Name | Player name(*) | Github repository
 Name | Player name(*) | Github repository
 -------- | ---------| --------
 Tiago Tavares | player_ttavares | https://github.com/TiagoaTavares
+Diogo Silva | player_diogosilva | https://github.com/diogosilva0307/rws2019_diogosilva.git
 
 # Team Blue
 
