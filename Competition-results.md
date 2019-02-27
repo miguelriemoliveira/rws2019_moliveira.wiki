@@ -2,12 +2,15 @@ Maintained by **someone** who volunteered by being the last one to arrive!
 
 # Log of played games
 
-Date 02/03/2018  | Red | Green | Blue | Winner / Best Hunter
+Date 22/02/2019  | Red | Green | Blue | Winner / Best Hunter
 ------------- | ----| ---- | ---- | ----
 Game 1: 22/02/2019 15:17| 1 | -1 | -3 | Red
 Game 2: 22/02/2019 15:49| 9 | -4 | -5 | Red
 Game 3: 22/02/2019 16:13| 8 | -7 | -6 | Red
 Game 4: 22/02/2019 16:51| -3 | -1 | 4 | Blue
+
+Date 27/02/2019  | Red | Green | Blue | Winner / Best Hunter
+------------- | ----| ---- | ---- | ----
 
 
 
