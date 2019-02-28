@@ -13,7 +13,7 @@ Date 27/02/2019  | Red | Green | Blue | Winner / Best Hunter
 ------------- | ----| ---- | ---- | ----
 Game 5: 27/02/2019 15:41| -6 | -5 | 10 | Blue
 Game 6: 27/02/2019 15:46| 1 | -2 | -4 | Red
-Game 7: 27/02/2019 16:15| 0 | 5 | -6 | Green
+Game 7: 27/02/2019 16:15| 0 | 5 | -6 | Green -
 
 Date 28/02/2019  | Red | Green | Blue | Winner / Best Hunter
 ------------- | ----| ---- | ---- | ----
